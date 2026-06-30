@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tecnología Emergente</title>
+
+    <style>
+    *{
+        box-sizing:border-box;
+    }
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    body{
+        margin:0;
+        font-family:Arial, sans-serif;
+        background:#f3f6fb;
+        color:#1f2937;
+        line-height:1.6;
+    }
+
+    header{
+        background:linear-gradient(135deg,#0f5fa8,#0ea5e9);
+        color:white;
+        padding:35px 20px;
+        text-align:center;
+    }
+
+    header h1{
+        margin:0;
+        font-size:36px;
+    }
+
+    header p{
+        font-size:18px;
+    }
+
+    nav{
+        margin-top:20px;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:6px;
+        padding:10px 14px;
+        border-radius:20px;
+        background:rgba(255,255,255,0.18);
+        display:inline-block;
+        font-weight:bold;
+    }
+
+    nav a:hover{
+        background:white;
+        color:#0f5fa8;
+    }
+
+    .hero{
+        max-width:1100px;
+        margin:25px auto;
+        background:white;
+        padding:30px;
+        border-radius:22px;
+        display:grid;
+        grid-template-columns:1fr;
+        gap:20px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    @media(min-width:800px){
+        .hero{
+            grid-template-columns:1fr 1fr;
+            align-items:center;
+        }
+    }
+
+    .hero img{
+        width:100%;
+        border-radius:18px;
+    }
+
+    section{
+        max-width:1100px;
+        margin:25px auto;
+        background:white;
+        padding:30px;
+        border-radius:22px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    h2{
+        color:#0f5fa8;
+        margin-top:0;
+    }
+
+    .cards{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    @media(min-width:800px){
+        .cards{
+            grid-template-columns:repeat(3,1fr);
+        }
+    }
+
+    .card{
+        background:#eaf3ff;
+        padding:20px;
+        border-radius:16px;
+        border:1px solid #bfdbfe;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:15px;
+    }
+
+    th,td{
+        border:1px solid #cbd5e1;
+        padding:12px;
+        text-align:left;
+    }
+
+    th{
+        background:#0f5fa8;
+        color:white;
+    }
+
+    iframe{
+        max-width:100%;
+        border-radius:16px;
+    }
+
+    button{
+        background:#0f5fa8;
+        color:white;
+        padding:12px 18px;
+        border:none;
+        border-radius:10px;
+        cursor:pointer;
+        font-weight:bold;
+    }
+
+    button:hover{
+        background:#0b4a82;
+    }
+
+    footer{
+        background:#0f172a;
+        color:white;
+        text-align:center;
+        padding:25px;
+        margin-top:30px;
+    }
+
+    footer a{
+        color:#93c5fd;
+    }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Inteligencia Artificial Generativa</h1>
+    <p>Una tecnología que transforma la forma de crear contenido digital</p>
+
+    <nav>
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#funciona">¿Cómo funciona?</a>
+        <a href="#aplicaciones">Aplicaciones</a>
+        <a href="#ventajas">Ventajas y riesgos</a>
+        <a href="#video">Video</a>
+        <a href="#referencias">Referencias</a>
+    </nav>
+</header>
+
+<main>
+
+    <div class="hero">
+        <div>
+            <h2>El futuro de la creación digital</h2>
+            <p>
+                La inteligencia artificial generativa permite crear texto, imágenes,
+                música, código y otros contenidos a partir de instrucciones dadas por los usuarios.
+            </p>
+            <button onclick="mostrarMensaje()">Ver mensaje</button>
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80"
+                 alt="Imagen relacionada con inteligencia artificial">
+        </div>
+    </div>
+
+    <section id="que-es">
+        <h2>¿Qué es?</h2>
+        <p>
+            La inteligencia artificial generativa es una rama de la IA capaz de producir
+            contenido nuevo a partir de datos, patrones e instrucciones proporcionadas por el usuario.
+        </p>
+    </section>
+
+    <section id="funciona">
+        <h2>¿Cómo funciona?</h2>
+        <ol>
+            <li>El usuario escribe una instrucción o prompt.</li>
+            <li>El sistema analiza el texto de entrada.</li>
+            <li>El modelo procesa patrones aprendidos.</li>
+            <li>La IA genera una respuesta nueva.</li>
+        </ol>
+    </section>
+
+    <section id="aplicaciones">
+        <h2>Aplicaciones reales</h2>
+
+        <div class="cards">
+            <article class="card">
+                <h3>Educación</h3>
+                <p>Apoya tutorías, creación de materiales y aprendizaje personalizado.</p>
+            </article>
+
+            <article class="card">
+                <h3>Empresas</h3>
+                <p>Automatiza reportes, atención al cliente y análisis de datos.</p>
+            </article>
+
+            <article class="card">
+                <h3>Desarrollo de software</h3>
+                <p>Ayuda a generar código, documentar procesos y corregir errores.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="ventajas">
+        <h2>Ventajas y riesgos</h2>
+
+        <table>
+            <tr>
+                <th>Ventajas</th>
+                <th>Riesgos</th>
+            </tr>
+            <tr>
+                <td>Aumenta la productividad.</td>
+                <td>Puede generar información incorrecta.</td>
+            </tr>
+            <tr>
+                <td>Apoya el aprendizaje y la creatividad.</td>
+                <td>Puede afectar la privacidad de los datos.</td>
+            </tr>
+            <tr>
+                <td>Automatiza tareas repetitivas.</td>
+                <td>Puede crear dependencia tecnológica.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="video">
+        <h2>Video recomendado</h2>
+
+        <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/aircAruvnKk"
+            title="Video sobre inteligencia artificial"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section id="referencias">
+        <h2>Referencias</h2>
+
+        <ul>
+            <li>IBM. What is Artificial Intelligence?</li>
+            <li>Google Cloud. Introduction to Generative AI.</li>
+            <li>Microsoft Learn. AI Fundamentals.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>Proyecto Final TIC | Universidad Tecnológica de Panamá</p>
+    <p>Integrantes: Nombre 1 y Nombre 2</p>
+</footer>
+
+<script>
+function mostrarMensaje(){
+    alert("La tecnología transforma la forma en que aprendemos, trabajamos y nos comunicamos.");
+}
+</script>
+
+</body>
+</html>
